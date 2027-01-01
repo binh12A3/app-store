@@ -1,48 +1,83 @@
-# VNMap — Biết tốc độ giới hạn, chủ động trên mọi hành trình
+# 🚗 VNMap: bong bóng tốc độ nhỏ gọn cho mọi màn hình Android
 
-**Tra cứu giới hạn tốc độ và cảnh báo giao thông ngay trên điện thoại.** VNMap dùng GPS để hiển thị tốc độ xe, tên đường, giới hạn tốc độ và các cảnh báo phía trước. Dữ liệu tra cứu hoạt động ngoại tuyến, phù hợp cả khi di chuyển ở nơi kết nối mạng không ổn định.
+**Biết tốc độ giới hạn, thấy camera từ trước, mà vẫn xem được bản đồ, nghe nhạc hay làm việc khác.**
 
-## Tính năng miễn phí
+VNMap hiện một **bong bóng nhỏ nổi trên màn hình**: tốc độ giới hạn, tốc độ xe, tên đường và cảnh báo phía trước. Không cần mở app, không che mất thứ bạn đang xem.
 
-- Xem tốc độ GPS và giới hạn tốc độ hiện tại.
-- Nhận diện tên đường và khu vực đang di chuyển khi dữ liệu có sẵn.
-- Xem các cảnh báo giao thông phía trước theo hướng đang đi.
-- Tra cứu dữ liệu giao thông ngoại tuyến sau khi cài đặt ứng dụng.
-- Xem mã thiết bị, trạng thái bản quyền và phiên bản ứng dụng trong mục **Thông tin ứng dụng**.
-- Kiểm tra phiên bản mới và xem nội dung cập nhật khi có kết nối mạng.
+<p align="center"><a href="https://example.com/vnmap.apk"><img src="hinh/tai-apk.svg" alt="Tải APK" width="240"></a></p>
 
-## Bong bóng giao thông — tính năng bản quyền
+![Bong bóng VNMap trên Android Auto](hinh/android-auto-1.jpg)
 
-Kích hoạt bản quyền để sử dụng bong bóng nổi VNMap trên màn hình trong khi dùng ứng dụng khác. Bong bóng giúp theo dõi thông tin hành trình mà không cần chuyển về ứng dụng.
+## 🎯 Bong bóng nhỏ gọn, tiện lợi
 
-- Chọn kiểu hiển thị **Hình chữ nhật**, **Hình viên thuốc** hoặc **Hình tròn**.
-- Tùy chỉnh kích thước bong bóng và chọn hiển thị tốc độ GPS, tên đường.
-- Bật hoặc tắt nhanh cảnh báo bằng giọng nói ngay trên bong bóng hình chữ nhật.
-- Chọn nội dung đọc: cảnh báo quá tốc độ, tốc độ giới hạn hiện tại hoặc tiếp theo, cảnh báo camera và các biển báo khác.
-- Bật bong bóng khi màn hình khởi động.
-- Bật nhóm **Biển báo thêm** để hiển thị các cảnh báo như cấm vượt, khu dân cư, camera giao thông và những biển báo khác.
-- Xem hình minh họa trước khi áp dụng các tùy chọn hiển thị.
+- **Nhìn một lần là hiểu:** biển tốc độ giới hạn, số km/h đang chạy, tên đường.
+- **Cảnh báo tự hiện khi cần:** camera, tốc độ giới hạn tiếp theo, kèm số mét còn lại.
+- **Kéo đi đâu cũng được**, đẩy sát cạnh để thu gọn khi muốn thoáng màn hình.
+- **3 kiểu:** hình chữ nhật, viên thuốc, hình tròn.
+- **Chỉnh kích thước từ 75% đến 200%**, vừa từ điện thoại nhỏ đến màn hình ô tô.
+- **Bật/tắt tiếng** ngay trên bong bóng hình chữ nhật.
+- **Tự bật cùng màn hình**, lên xe là có.
 
-## Kích hoạt bản quyền
+![Chọn kiểu và kích thước bong bóng](hinh/kieu-bong-bong.jpg)
 
-1. Mở **Thông tin ứng dụng** bằng nút **i**.
-2. Sao chép **Mã thiết bị** bằng biểu tượng sao chép để gửi cho quản trị viên.
-3. Sau khi thiết bị được cấp quyền, nhấn **Kích hoạt** khi điện thoại có kết nối mạng.
-4. Khi kích hoạt thành công, trạng thái bản quyền và ngày kích hoạt sẽ xuất hiện trong thông tin ứng dụng cùng dấu hiệu **VIP**.
-5. Mở **Cài đặt** hoặc nhấn **Bật bong bóng** để bắt đầu sử dụng tính năng bản quyền.
+## 📺 Nổi trên Android Auto
 
-Bản quyền được xác thực theo mã thiết bị. Nếu chưa được cấp quyền, các tính năng cơ bản trên màn hình chính vẫn dùng được; bong bóng và trang cài đặt bong bóng yêu cầu kích hoạt trước. Thiết bị bị khóa sẽ hiển thị hướng dẫn liên hệ quản trị viên.
+Bong bóng hiện ngay trên màn hình xe, cả khi đang mở ứng dụng khác.
 
-## Thiết lập cần thiết
+![Bong bóng hiện tốc độ giới hạn tiếp theo trên Android Auto](hinh/android-auto-2.jpg)
 
-- Cho phép quyền vị trí và bật GPS để cập nhật tốc độ, đường đi và cảnh báo theo hướng di chuyển.
-- Cấp quyền hiển thị trên ứng dụng khác để dùng bong bóng nổi.
-- Cần kết nối mạng để kiểm tra/cập nhật phiên bản và kích hoạt hoặc kiểm tra bản quyền. Việc tra cứu dữ liệu giao thông vẫn hoạt động ngoại tuyến.
+> Khả năng hiển thị trên Android Auto tùy cách thiết lập trên từng máy và xe. Nhắn mình để được hỏi kỹ trước khi mua.
 
-## Bắt đầu với VNMap
+## 🖥️ Cài thẳng lên màn hình Android trên xe
 
-Cài ứng dụng, bật dịch vụ vị trí và mở VNMap để xem thông tin tốc độ. Muốn sử dụng bong bóng, mở **Thông tin ứng dụng**, gửi mã thiết bị cho quản trị viên để kích hoạt bản quyền.
+Xe có màn Android thì cài trực tiếp file APK, **không cần điện thoại, không cần CH Play**.
 
-**Liên hệ kích hoạt/hỗ trợ:** [Bổ sung thông tin liên hệ của quản trị viên]
+![VNMap chạy trên màn hình Android ô tô](hinh/man-hinh-xe.jpg)
 
-*VNMap hỗ trợ tham khảo thông tin giao thông khi di chuyển. Hãy luôn quan sát biển báo thực tế và tuân thủ luật giao thông.*
+## 📱 Hỗ trợ cả máy cũ: Android 6.0 trở lên
+
+Điện thoại cũ hay màn hình xe đời trước vẫn dùng được, miễn là từ **Android 6.0**.
+
+## 🔔 Giọng đọc tiếng Việt
+
+Mắt nhìn đường, tai nghe cảnh báo:
+
+- Chạy quá tốc độ giới hạn
+- Tốc độ giới hạn hiện tại và tiếp theo
+- Camera phạt nguội, camera tốc độ, camera đèn đỏ
+- Khu dân cư, cấm vượt và các biển báo khác
+
+Loại nào không muốn nghe thì tắt riêng loại đó.
+
+![Tùy chọn giọng đọc](hinh/giong-noi.jpg)
+
+## 🗺️ Chạy offline, không tốn 4G khi lái
+
+- Bản đồ nằm sẵn trong máy sau lần tải đầu.
+- Có bản dữ liệu mới, app báo và cập nhật ngay trong app.
+
+![VNMap trên điện thoại](hinh/dien-thoai.jpg)
+
+## 💰 Giá
+
+- **Dùng thử miễn phí 7 ngày**
+- **Chỉ 100k, dùng vĩnh viễn** (kích hoạt VIP theo từng máy)
+
+## ⚙️ Cài đặt
+
+<p align="center"><a href="https://example.com/vnmap.apk"><img src="hinh/tai-apk.svg" alt="Tải APK" width="240"></a></p>
+
+1. Cài file APK, cho phép cài từ nguồn này nếu máy hỏi.
+2. Mở app lần đầu **khi có mạng** để đăng ký dùng thử và tải bản đồ.
+3. Cấp quyền **Vị trí** và **Hiển thị trên ứng dụng khác**.
+4. Bấm **Bật bong bóng** và lên đường.
+
+## 💬 Liên hệ mua và hỗ trợ
+
+**Zalo: [Bình](http://zaloapp.com/qr/p/gzqoasua4nck)** 👈
+
+<img src="hinh/zalo-binh.jpg" alt="Mã QR Zalo" width="260">
+
+---
+
+*VNMap là công cụ tham khảo. Dữ liệu có thể chưa cập nhật kịp thực tế: luôn quan sát biển báo, tuân thủ luật giao thông và không thao tác trên màn hình khi đang lái.*
